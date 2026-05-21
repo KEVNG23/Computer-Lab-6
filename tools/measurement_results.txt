@@ -1,0 +1,383 @@
+Lab 6 measurements Wed May 20 21:40:57 AEST 2026
+===== TaskA_semaphore_1x_passes (mutex=0, medium=200) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=8000000
+[4230 ms] Task2_MEDIUM pass 2 END non-critical computation
+[4380 ms] Task3_LOW    pass 2 RELEASED critical section held=380 ms shared=1002
+[4380 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 360 ms
+[4400 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=8000000
+[8230 ms] Task2_MEDIUM pass 3 END non-critical computation
+[8380 ms] Task3_LOW    pass 3 RELEASED critical section held=380 ms shared=1003
+[8380 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 360 ms
+[8400 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=8000000
+[12230 ms] Task2_MEDIUM pass 4 END non-critical computation
+[12380 ms] Task3_LOW    pass 4 RELEASED critical section held=380 ms shared=1004
+[12380 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 360 ms
+[12400 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[16000 ms] Task3_LOW    pass 5 wants shared resource
+[16000 ms] Task3_LOW    pass 5 ACQUIRED shared resource
+[16020 ms] Task1_HIGH   pass 5 ENTER/request critical section
+[16030 ms] Task2_MEDIUM pass 5 START non-critical computation iterations=8000000
+[16230 ms] Task2_MEDIUM pass 5 END non-critical computation
+[16380 ms] Task3_LOW    pass 5 RELEASED critical section held=380 ms shared=1005
+[16380 ms] Task1_HIGH   pass 5 ACQUIRED after waiting 360 ms
+[16400 ms] Task1_HIGH   pass 5 LEAVE critical section shared=1016
+REPORT pass 5: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[20000 ms] Task3_LOW    pass 6 wants shared resource
+[20000 ms] Task3_LOW    pass 6 ACQUIRED shared resource
+[20020 ms] Task1_HIGH   pass 6 ENTER/request critical section
+[20030 ms] Task2_MEDIUM pass 6 START non-critical computation iterations=8000000
+[20230 ms] Task2_MEDIUM pass 6 END non-critical computation
+[20380 ms] Task3_LOW    pass 6 RELEASED critical section held=380 ms shared=1006
+[20380 ms] Task1_HIGH   pass 6 ACQUIRED after waiting 360 ms
+[20400 ms] Task1_HIGH   pass 6 LEAVE critical section shared=1017
+REPORT pass 6: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[24000 ms] Task3_LOW    pass 7 wants shared resource
+[24000 ms] Task3_LOW    pass 7 ACQUIRED shared resource
+[24020 ms] Task1_HIGH   pass 7 ENTER/request critical section
+[24030 ms] Task2_MEDIUM pass 7 START non-critical computation iterations=8000000
+[24230 ms] Task2_MEDIUM pass 7 END non-critical computation
+[24380 ms] Task3_LOW    pass 7 RELEASED critical section held=380 ms shared=1007
+[24380 ms] Task1_HIGH   pass 7 ACQUIRED after waiting 360 ms
+[24400 ms] Task1_HIGH   pass 7 LEAVE critical section shared=1018
+REPORT pass 7: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 5, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 6, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 7, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+
+===== TaskB_semaphore_0.5x (mutex=0, medium=100) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=4000000
+[4130 ms] Task2_MEDIUM pass 2 END non-critical computation
+[4280 ms] Task3_LOW    pass 2 RELEASED critical section held=280 ms shared=1002
+[4280 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 260 ms
+[4300 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=280 ms, wait=260 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=4000000
+[8130 ms] Task2_MEDIUM pass 3 END non-critical computation
+[8280 ms] Task3_LOW    pass 3 RELEASED critical section held=280 ms shared=1003
+[8280 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 260 ms
+[8300 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=280 ms, wait=260 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=4000000
+[12130 ms] Task2_MEDIUM pass 4 END non-critical computation
+[12280 ms] Task3_LOW    pass 4 RELEASED critical section held=280 ms shared=1004
+[12280 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 260 ms
+[12300 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=280 ms, wait=260 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 280, 'wait': 260, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 280, 'wait': 260, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 280, 'wait': 260, 'own_critical_work': 20}
+
+===== TaskB_semaphore_1x (mutex=0, medium=200) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=8000000
+[4230 ms] Task2_MEDIUM pass 2 END non-critical computation
+[4380 ms] Task3_LOW    pass 2 RELEASED critical section held=380 ms shared=1002
+[4380 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 360 ms
+[4400 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=8000000
+[8230 ms] Task2_MEDIUM pass 3 END non-critical computation
+[8380 ms] Task3_LOW    pass 3 RELEASED critical section held=380 ms shared=1003
+[8380 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 360 ms
+[8400 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=8000000
+[12230 ms] Task2_MEDIUM pass 4 END non-critical computation
+[12380 ms] Task3_LOW    pass 4 RELEASED critical section held=380 ms shared=1004
+[12380 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 360 ms
+[12400 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=380 ms, wait=360 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 380, 'wait': 360, 'own_critical_work': 20}
+
+===== TaskB_semaphore_2x (mutex=0, medium=400) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=16000000
+[4430 ms] Task2_MEDIUM pass 2 END non-critical computation
+[4580 ms] Task3_LOW    pass 2 RELEASED critical section held=580 ms shared=1002
+[4580 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 560 ms
+[4600 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=580 ms, wait=560 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=16000000
+[8430 ms] Task2_MEDIUM pass 3 END non-critical computation
+[8580 ms] Task3_LOW    pass 3 RELEASED critical section held=580 ms shared=1003
+[8580 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 560 ms
+[8600 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=580 ms, wait=560 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=16000000
+[12430 ms] Task2_MEDIUM pass 4 END non-critical computation
+[12580 ms] Task3_LOW    pass 4 RELEASED critical section held=580 ms shared=1004
+[12580 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 560 ms
+[12600 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=580 ms, wait=560 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 580, 'wait': 560, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 580, 'wait': 560, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 580, 'wait': 560, 'own_critical_work': 20}
+
+===== TaskB_semaphore_4x (mutex=0, medium=800) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=32000000
+[4831 ms] Task2_MEDIUM pass 2 END non-critical computation
+[4981 ms] Task3_LOW    pass 2 RELEASED critical section held=981 ms shared=1002
+[4981 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 961 ms
+[5001 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=981 ms, wait=961 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=32000000
+[8831 ms] Task2_MEDIUM pass 3 END non-critical computation
+[8981 ms] Task3_LOW    pass 3 RELEASED critical section held=981 ms shared=1003
+[8981 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 961 ms
+[9001 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=981 ms, wait=961 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=32000000
+[12831 ms] Task2_MEDIUM pass 4 END non-critical computation
+[12981 ms] Task3_LOW    pass 4 RELEASED critical section held=981 ms shared=1004
+[12981 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 961 ms
+[13001 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=981 ms, wait=961 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 981, 'wait': 961, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 981, 'wait': 961, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 981, 'wait': 961, 'own_critical_work': 20}
+
+===== TaskB_semaphore_8x (mutex=0, medium=1600) =====
+[0 ms] Task3_LOW    pass 1 wants shared resource
+[0 ms] Task3_LOW    pass 1 ACQUIRED shared resource
+[20 ms] Task1_HIGH   pass 1 ENTER/request critical section
+[30 ms] Task2_MEDIUM pass 1 START non-critical computation iterations=64000000
+[1632 ms] Task2_MEDIUM pass 1 END non-critical computation
+[1782 ms] Task3_LOW    pass 1 RELEASED critical section held=1782 ms shared=1001
+[1782 ms] Task1_HIGH   pass 1 ACQUIRED after waiting 1762 ms
+[1802 ms] Task1_HIGH   pass 1 LEAVE critical section shared=1012
+REPORT pass 1: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4030 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=64000000
+[5632 ms] Task2_MEDIUM pass 2 END non-critical computation
+[5782 ms] Task3_LOW    pass 2 RELEASED critical section held=1782 ms shared=1002
+[5782 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 1762 ms
+[5802 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8030 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=64000000
+[9632 ms] Task2_MEDIUM pass 3 END non-critical computation
+[9782 ms] Task3_LOW    pass 3 RELEASED critical section held=1782 ms shared=1003
+[9782 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 1762 ms
+[9802 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12030 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=64000000
+[13632 ms] Task2_MEDIUM pass 4 END non-critical computation
+[13782 ms] Task3_LOW    pass 4 RELEASED critical section held=1782 ms shared=1004
+[13782 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 1762 ms
+[13802 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[16000 ms] Task3_LOW    pass 5 wants shared resource
+[16000 ms] Task3_LOW    pass 5 ACQUIRED shared resource
+[16020 ms] Task1_HIGH   pass 5 ENTER/request critical section
+[16030 ms] Task2_MEDIUM pass 5 START non-critical computation iterations=64000000
+[17632 ms] Task2_MEDIUM pass 5 END non-critical computation
+[17782 ms] Task3_LOW    pass 5 RELEASED critical section held=1782 ms shared=1005
+[17782 ms] Task1_HIGH   pass 5 ACQUIRED after waiting 1762 ms
+[17802 ms] Task1_HIGH   pass 5 LEAVE critical section shared=1016
+REPORT pass 5: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[20000 ms] Task3_LOW    pass 6 wants shared resource
+[20000 ms] Task3_LOW    pass 6 ACQUIRED shared resource
+[20020 ms] Task1_HIGH   pass 6 ENTER/request critical section
+[20030 ms] Task2_MEDIUM pass 6 START non-critical computation iterations=64000000
+[21632 ms] Task2_MEDIUM pass 6 END non-critical computation
+[21782 ms] Task3_LOW    pass 6 RELEASED critical section held=1782 ms shared=1006
+[21782 ms] Task1_HIGH   pass 6 ACQUIRED after waiting 1762 ms
+[21802 ms] Task1_HIGH   pass 6 LEAVE critical section shared=1017
+REPORT pass 6: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+[24000 ms] Task3_LOW    pass 7 wants shared resource
+[24000 ms] Task3_LOW    pass 7 ACQUIRED shared resource
+[24020 ms] Task1_HIGH   pass 7 ENTER/request critical section
+[24030 ms] Task2_MEDIUM pass 7 START non-critical computation iterations=64000000
+[25632 ms] Task2_MEDIUM pass 7 END non-critical computation
+[25782 ms] Task3_LOW    pass 7 RELEASED critical section held=1782 ms shared=1007
+[25782 ms] Task1_HIGH   pass 7 ACQUIRED after waiting 1762 ms
+[25802 ms] Task1_HIGH   pass 7 LEAVE critical section shared=1018
+REPORT pass 7: Task1_HIGH request-to-release=1782 ms, wait=1762 ms, own-critical-work=20 ms
+
+=== REPORT SUMMARY ===
+{'pass': 1, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 2, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 5, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 6, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+{'pass': 7, 'request_to_release': 1782, 'wait': 1762, 'own_critical_work': 20}
+
+===== TaskB_mutex_1x (mutex=1, medium=200) =====
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4180 ms] Task3_LOW    pass 2 RELEASED critical section held=180 ms shared=1002
+[4180 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 160 ms
+[4200 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[4200 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=8000000
+[4400 ms] Task2_MEDIUM pass 2 END non-critical computation
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8180 ms] Task3_LOW    pass 3 RELEASED critical section held=180 ms shared=1003
+[8180 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 160 ms
+[8200 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[8200 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=8000000
+[8400 ms] Task2_MEDIUM pass 3 END non-critical computation
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12180 ms] Task3_LOW    pass 4 RELEASED critical section held=180 ms shared=1004
+[12180 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 160 ms
+[12200 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[12200 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=8000000
+[12400 ms] Task2_MEDIUM pass 4 END non-critical computation
+
+=== REPORT SUMMARY ===
+{'pass': 2, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+
+===== TaskB_mutex_8x (mutex=1, medium=1600) =====
+[0 ms] Task3_LOW    pass 1 wants shared resource
+[0 ms] Task3_LOW    pass 1 ACQUIRED shared resource
+[20 ms] Task1_HIGH   pass 1 ENTER/request critical section
+[180 ms] Task3_LOW    pass 1 RELEASED critical section held=180 ms shared=1001
+[180 ms] Task1_HIGH   pass 1 ACQUIRED after waiting 160 ms
+[200 ms] Task1_HIGH   pass 1 LEAVE critical section shared=1012
+REPORT pass 1: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[200 ms] Task2_MEDIUM pass 1 START non-critical computation iterations=64000000
+[1802 ms] Task2_MEDIUM pass 1 END non-critical computation
+[4000 ms] Task3_LOW    pass 2 wants shared resource
+[4000 ms] Task3_LOW    pass 2 ACQUIRED shared resource
+[4020 ms] Task1_HIGH   pass 2 ENTER/request critical section
+[4180 ms] Task3_LOW    pass 2 RELEASED critical section held=180 ms shared=1002
+[4180 ms] Task1_HIGH   pass 2 ACQUIRED after waiting 160 ms
+[4200 ms] Task1_HIGH   pass 2 LEAVE critical section shared=1013
+REPORT pass 2: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[4200 ms] Task2_MEDIUM pass 2 START non-critical computation iterations=64000000
+[5802 ms] Task2_MEDIUM pass 2 END non-critical computation
+[8000 ms] Task3_LOW    pass 3 wants shared resource
+[8000 ms] Task3_LOW    pass 3 ACQUIRED shared resource
+[8020 ms] Task1_HIGH   pass 3 ENTER/request critical section
+[8180 ms] Task3_LOW    pass 3 RELEASED critical section held=180 ms shared=1003
+[8180 ms] Task1_HIGH   pass 3 ACQUIRED after waiting 160 ms
+[8200 ms] Task1_HIGH   pass 3 LEAVE critical section shared=1014
+REPORT pass 3: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[8200 ms] Task2_MEDIUM pass 3 START non-critical computation iterations=64000000
+[9802 ms] Task2_MEDIUM pass 3 END non-critical computation
+[12000 ms] Task3_LOW    pass 4 wants shared resource
+[12000 ms] Task3_LOW    pass 4 ACQUIRED shared resource
+[12020 ms] Task1_HIGH   pass 4 ENTER/request critical section
+[12180 ms] Task3_LOW    pass 4 RELEASED critical section held=180 ms shared=1004
+[12180 ms] Task1_HIGH   pass 4 ACQUIRED after waiting 160 ms
+[12200 ms] Task1_HIGH   pass 4 LEAVE critical section shared=1015
+REPORT pass 4: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[12200 ms] Task2_MEDIUM pass 4 START non-critical computation iterations=64000000
+[13802 ms] Task2_MEDIUM pass 4 END non-critical computation
+[16000 ms] Task3_LOW    pass 5 wants shared resource
+[16000 ms] Task3_LOW    pass 5 ACQUIRED shared resource
+[16020 ms] Task1_HIGH   pass 5 ENTER/request critical section
+[16180 ms] Task3_LOW    pass 5 RELEASED critical section held=180 ms shared=1005
+[16180 ms] Task1_HIGH   pass 5 ACQUIRED after waiting 160 ms
+[16200 ms] Task1_HIGH   pass 5 LEAVE critical section shared=1016
+REPORT pass 5: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[16200 ms] Task2_MEDIUM pass 5 START non-critical computation iterations=64000000
+[17802 ms] Task2_MEDIUM pass 5 END non-critical computation
+[20000 ms] Task3_LOW    pass 6 wants shared resource
+[20000 ms] Task3_LOW    pass 6 ACQUIRED shared resource
+[20020 ms] Task1_HIGH   pass 6 ENTER/request critical section
+[20180 ms] Task3_LOW    pass 6 RELEASED critical section held=180 ms shared=1006
+[20180 ms] Task1_HIGH   pass 6 ACQUIRED after waiting 160 ms
+[20200 ms] Task1_HIGH   pass 6 LEAVE critical section shared=1017
+REPORT pass 6: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[20200 ms] Task2_MEDIUM pass 6 START non-critical computation iterations=64000000
+[21802 ms] Task2_MEDIUM pass 6 END non-critical computation
+[24000 ms] Task3_LOW    pass 7 wants shared resource
+[24000 ms] Task3_LOW    pass 7 ACQUIRED shared resource
+[24020 ms] Task1_HIGH   pass 7 ENTER/request critical section
+[24180 ms] Task3_LOW    pass 7 RELEASED critical section held=180 ms shared=1007
+[24180 ms] Task1_HIGH   pass 7 ACQUIRED after waiting 160 ms
+[24200 ms] Task1_HIGH   pass 7 LEAVE critical section shared=1018
+REPORT pass 7: Task1_HIGH request-to-release=180 ms, wait=160 ms, own-critical-work=20 ms
+[24200 ms] Task2_MEDIUM pass 7 START non-critical computation iterations=64000000
+[25802 ms] Task2_MEDIUM pass 7 END non-critical computation
+
+=== REPORT SUMMARY ===
+{'pass': 1, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 2, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 3, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 4, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 5, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 6, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+{'pass': 7, 'request_to_release': 180, 'wait': 160, 'own_critical_work': 20}
+
